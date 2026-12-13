@@ -1,9 +1,8 @@
 # AutoSklep: dokumentacja projektu na zaliczenie półrocza
 
 **Klasa:** II technikum  
-**Autor:** ................................................  
-**Przedmiot:** .............................................  
-**Data:** ..................................................
+**Autor:** Olaf Boguń    
+**Data:** 12.12.2026
 
 ## 1. Temat i cel projektu
 
