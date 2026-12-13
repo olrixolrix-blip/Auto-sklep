@@ -91,34 +91,3 @@ Każdy samochód ma przypisaną markę. W tym celu pole `marka_id` wskazuje reko
 **Usuwanie:** kliknij „Usuń” i potwierdź decyzję.  
 **Wylogowanie:** kliknij „Wyloguj” w górnej części strony.
 
-## 10. Przykładowe testy do samodzielnego wykonania
-
-W kolumnie „Wynik” wpisz **OK** dopiero po rzeczywistym sprawdzeniu działania aplikacji.
-
-| Test | Oczekiwany rezultat | Wynik |
-|---|---|---|
-| Rejestracja nowego konta | Powstaje konto i można przejść do logowania. | ........ |
-| Logowanie poprawnym hasłem | Otwiera się panel samochodów. | ........ |
-| Logowanie błędnym hasłem | Pojawia się komunikat o błędzie. | ........ |
-| Wejście do panelu bez logowania | Przekierowanie do logowania. | ........ |
-| Dodanie samochodu | Nowy samochód pojawia się w tabeli. | ........ |
-| Edycja ceny | Nowa cena pozostaje po odświeżeniu. | ........ |
-| Wyszukiwanie modelu | Wyświetlają się pasujące samochody. | ........ |
-| Usunięcie samochodu | Wybrany rekord znika z listy. | ........ |
-| Wylogowanie | Panel przestaje być dostępny bez logowania. | ........ |
-
-## 11. Co sprawiło trudność?
-
-*Do uzupełnienia przez autora własnymi słowami.* Przykłady zagadnień: połączenie PHP z bazą, sprawdzanie hasła, wyświetlanie komunikatów błędów, aktualizowanie tabeli po zapisaniu danych.
-
-## 12. Wnioski
-
-Projekt pokazuje, jak połączyć stronę internetową z bazą danych i jak udostępnić panel tylko zalogowanym użytkownikom. Dzięki niemu można przećwiczyć formularze, podstawowe operacje na rekordach oraz działanie logowania.
-
-## 13. Ograniczenia projektu
-
-Projekt przygotowano do nauki i uruchamiania lokalnie w XAMPP. Nie jest gotowym systemem internetowym do publicznego udostępniania. Nie ma odzyskiwania hasła, ograniczenia liczby prób logowania ani panelu administratora. Każda zarejestrowana osoba ma dostęp do tej samej listy samochodów. Do prawdziwego komisu należałoby dodatkowo zadbać o zabezpieczenie rejestracji i konfigurację serwera.
-
-## 14. Miejsce na zrzuty ekranu
-
-Do dokumentacji warto dodać własne zrzuty: (1) ekran rejestracji, (2) ekran logowania, (3) lista samochodów, (4) formularz edycji, (5) widok tabel w phpMyAdmin. Zrzuty wykonaj po uruchomieniu projektu, aby przedstawiały faktyczny wynik pracy.
